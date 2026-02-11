@@ -1,0 +1,78 @@
+name: URL Support Request
+description: Request support for a website URL to scan and import ingredients.
+title: "[URL Support]: <Domain or page title>"
+labels: ["url-support", "import-support"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to request support for a website where Neru Plan should scan ingredients correctly.
+  - type: input
+    id: recipe-url
+    attributes:
+      label: Website URL
+      description: Paste the exact recipe page URL.
+      placeholder: https://example.com/recipe
+    validations:
+      required: true
+  - type: textarea
+    id: expected-result
+    attributes:
+      label: Expected Ingredient Result
+      description: Describe what ingredients Neru Plan should extract from this page.
+      placeholder: e.g. 200g flour, 2 eggs, 1 tsp salt
+    validations:
+      required: true
+  - type: textarea
+    id: current-result
+    attributes:
+      label: Current Result
+      description: Describe what currently happens with this URL.
+      placeholder: e.g. No ingredients found, wrong quantities, mixed with instructions
+    validations:
+      required: true
+  - type: dropdown
+    id: auth-required
+    attributes:
+      label: Does this page require login?
+      options:
+        - No
+        - Yes
+    validations:
+      required: true
+  - type: dropdown
+    id: paywall-required
+    attributes:
+      label: Is this page behind a paywall?
+      options:
+        - No
+        - Yes
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device
+      placeholder: e.g. iPhone 15 Pro, iPad Air
+    validations:
+      required: true
+  - type: input
+    id: os-version
+    attributes:
+      label: OS Version
+      placeholder: e.g. iOS 18.3, iPadOS 18.3
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: Neru Plan Version
+      placeholder: e.g. 1.0.2 (Build 45)
+    validations:
+      required: true
+  - type: textarea
+    id: additional-info
+    attributes:
+      label: Additional Info
+      description: Optional. Add screenshots, region/language of the site, and any extra context.

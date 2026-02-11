@@ -1,0 +1,61 @@
+name: Bug Report
+description: Report a software error or unexpected behavior in Neru Plan.
+title: "[BUG]: <Short description>"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please provide as much detail as possible so we can reproduce the issue.
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the bug
+      placeholder: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      value: |
+        1. Open Neru Plan
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      options:
+        - iPhone
+        - iPad
+        - iPhone + iPad (iCloud Sync)
+        - Mac (if applicable)
+    validations:
+      required: true
+  - type: input
+    id: os-version
+    attributes:
+      label: OS Version
+      placeholder: e.g. iOS 18.3, iPadOS 18.3
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Neru Plan Version
+      placeholder: e.g. 1.0.2 (Build 45)
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      placeholder: What should have happened?
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots or Video
+      description: Attach files directly in the issue, or paste links here.
